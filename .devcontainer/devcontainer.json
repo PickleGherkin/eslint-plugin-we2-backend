@@ -12,10 +12,10 @@
 		}
 	],
 	"customizations": {
-		"settings": {
-			"todo-tree.general.ripgrep": "/usr/bin/rg"
-		},
 		"vscode": {
+			"settings": {
+				"todo-tree.ripgrep.ripgrep": "/usr/bin/rg"
+			},
 			"extensions": [
 				"gruntfuggly.todo-tree",
 				"dbaeumer.vscode-eslint",
